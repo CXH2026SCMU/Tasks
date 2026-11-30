@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>华为商城</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    header{background:#e64398;color:#fff;padding:15px;text-align:center;font-size:24px;}
+    nav{background:#333;color:#fff;padding:10px;text-align:center;}
+    nav a{color:#fff;margin:0 12px;text-decoration:none;}
+    .container{width:90%;margin:20px auto;}
+    .goods{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+    .card{border:1px solid #ddd;border-radius:10px;padding:16px;text-align:center;}
+    .price{color:red;font-size:18px;margin-top:8px;}
+    img{
+      max-width:140px;
+      height:auto;
+      margin-bottom:10px;
+    }
+  </style>
+</head>
+<body>
+  <header>华为商城</header>
+  <nav>
+    <a href="#">首页</a>
+    <a href="#">手机</a>
+    <a href="#">平板</a>
+    <a href="#">配件</a>
+  </nav>
+  <div class="container">
+    <h2>热门商品</h2>
+    <div class="goods">
+      <div class="card">
+         <img src="./images/phone.jpeg" alt="手机">
+        <h3>手机</h3>
+        <div class="price">¥ 4999</div>
+      </div>
+      <div class="card">
+        <img src="./images/tablet.jpeg" alt="平板">
+        <h3>平板</h3>
+        <div class="price">¥ 3299</div>
+      </div>
+      <div class="card">
+        <img src="./images/watch.jpeg" alt="智能手表">
+        <h3>手表</h3>
+        <div class="price">¥ 1599</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
