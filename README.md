@@ -12,6 +12,8 @@
 | 阶段二 Git 进阶笔记（版本回滚与冲突） | [Git 进阶笔记](./notes/Git进阶笔记.md) |
 | 问题解决记录 | [问题解决记录](./notes/问题解决记录.md) |
 | 我的 Git 学习感想（提 PR 用） | [tech-assessment/stage1/git-idea](./tech-assessment/stage1/git-idea/) |
+| 前端学习笔记与实战（HTML / CSS / JavaScript） | [前端学习笔记与实战](#前端学习笔记与实战html--css--javascript) |
+| 华为商城静态页面 | [华为商城静态页面](#实战华为商城静态页面) |
 
 ## 目录结构
 
@@ -23,30 +25,18 @@
 │   ├── Git学习笔记.md
 │   ├── Git进阶笔记.md
 │   └── 问题解决记录.md
-└── tech-assessment/             # 考核任务
-    └── stage1/
-        └── git-idea/            # 各人 Git 感想，提 PR 到这里
-```
-
-## 学习路径索引
-
-- **阶段一** —— 环境配置、Markdown 基础（产出见仓库根目录与 `tech-assessment/stage1/`）
-- **阶段二 —— Geek 的出厂设置：GitHub 进阶与 Git 学习**
-  - [Git 学习笔记](./notes/Git学习笔记.md) —— 工作区/暂存区/仓库模型、完整提交流程
-  - [hello.md](./hello.md) —— 用 Git Bash 完成的第一次完整提交
-  - [更高效提交方式调研](./notes/Git学习笔记.md#五用-git-bash-提交麻烦吗有没有更高效的方式)
-  - [Git 进阶笔记](./notes/Git进阶笔记.md) —— 提交错了怎么回滚、冲突怎么解
-  - [README 索引改造记录](./notes/Git学习笔记.md#六给仓库做一个readme索引)
-- **阶段三及以后** —— 待补充
-
-## 问题排查
-
-踩过的坑都记在 [问题解决记录](./notes/问题解决记录.md) 里，按「现象 → 原因 → 解法」三段式书写，
-遇到相同报错可以先在这里搜一遍。
-
-## 关于仓库内图片显示不出来
-
-Markdown 里用绝对路径（如 `![](C:\Users\...\截图.png)`）引用本地图片，推到 GitHub 后必然裂图，
-因为服务器上没有你的硬盘。可行方案见
-[问题解决记录 · 仓库内图片显示不出来](./notes/问题解决记录.md#问题-5仓库里插入的图片在-github-页面显示不出来)，
-推荐图床 + 外链。
+├── tech-assessment/             # 考核任务
+│   └── stage1/
+│       └── git-idea/            # 各人 Git 感想，提 PR 到这里
+├── HTML学习笔记.md
+├── CSS学习笔记.md
+├── JavaScript学习笔记-1.md
+├── JavaScript学习笔记-2.md
+├── 华为商城网页制作学习感想.md
+└── huawei-shop/                 # 静态页面作业
+    ├── index.html               # 单文件页面（结构 + 内联样式）
+    ├── README.md                # 项目说明、技术点、运行方式
+    └── images/
+        ├── phone.jpeg           # 手机   956×771
+        ├── tablet.jpeg          # 平板   915×715
+        └── watch.jpeg           # 手表   990×775
