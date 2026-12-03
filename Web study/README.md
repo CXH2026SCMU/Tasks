@@ -59,5 +59,3 @@
 - 常用方法：字符串 `indexOf`/`substring`、数组 `slice`/`splice`/`concat`/`join`；
 - 函数是一等公民；注意 `var` 的变量提升，优先用 `let` / `const`；
 - 方法里的 `this` 指向调用者，可用 `that = this` 或 `apply`/`call` 控制；
-
-
