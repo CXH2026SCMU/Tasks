@@ -23,8 +23,7 @@
 | JavaScript 学习笔记（一） | [JavaScript 学习笔记（一）](<Web study/JavaScript学习笔记-1.md>) |
 | JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) |
 | 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) |
-| [华为商城静态页面](huawei-shop/README.md) | 页面源码与三张商品配图，含运行方式 | `huawei-shop/` |
-
+| 华为商城静态页面 | 页面源码与三张商品配图，含运行方式 | [华为商城静态页面](https://你的用户名.github.io/仓库名/) |
 ## 目录结构
 
 ```text
