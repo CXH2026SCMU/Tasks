@@ -10,7 +10,7 @@
 | 我想看 | 点这里 |
 | --- | --- |
 | Git 提交练习文档 | [hello.md](./hello.md) |
-| Git 学习笔记 | [Geek 与 GitHub 入门学习笔记.md](./Geek 与 GitHub 入门学习笔记.md) |
+| Git 学习笔记 | [Geek与GitHub入门学习笔记.md](./Geek与GitHub入门学习笔记.md) |
 | Git 进阶笔记（版本回滚与冲突） | [Git 进阶笔记](./notes/Git进阶笔记.md) |
 | 问题解决记录 | [问题解决记录](./notes/问题解决记录.md) |
 | 我的 Git 学习感想（提 PR 用） | [tech-assessment/stage1/git-idea](./tech-assessment/stage1/git-idea/) |
