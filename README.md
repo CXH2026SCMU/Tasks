@@ -13,8 +13,6 @@
 | Git 学习笔记 |[Geek 与 GitHub 入门学习笔记.md](<./Geek 与 GitHub 入门学习笔记.md>)|
 |GitHub-markdown-note|[GitHub-markdown-note.md](<./GitHub-markdown-note.md>)|
 | 问题解决记录 |[问题解决记录.md](<./问题解决记录.md>)|
-| 我的 Git 学习感想（提 PR 用） | [tech-assessment/stage1/git-idea](./tech-assessment/stage1/git-idea/) |
-
 ### 阶段三：前端学习与实战
 
 | 文档 | 主要内容 | 源文件 |
