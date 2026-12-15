@@ -76,7 +76,6 @@
   - [hello.md](./hello.md) —— 用 Git Bash 完成的第一次完整提交
   - [更高效提交方式调研](./notes/Git学习笔记.md#五用-git-bash-提交麻烦吗有没有更高效的方式)
   - [Git 进阶笔记](./notes/Git进阶笔记.md) —— 提交错了怎么回滚、冲突怎么解
-  - [README 索引改造记录](./notes/Git学习笔记.md#六给仓库做一个readme索引)
 - **阶段三 —— 前端学习实战（HTML / CSS / JavaScript）**
 
   大一阶段的前端学习记录：四份由 Word 整理的笔记（HTML、CSS、JavaScript 两份），加两篇静态页面的实践感想与配套源码（华为商城、Geek 组招新页）。
