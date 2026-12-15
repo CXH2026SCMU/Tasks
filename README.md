@@ -25,7 +25,7 @@
 | 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) |
 | 华为商城静态页面 | 页面源码与三张商品配图，含运行方式 | [华为商城静态页面](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
 | Geek 组招新网页复刻学习感想 | [Geek 招新网页制作学习感想](<./Geek招新网页制作学习感想.md>) |
-| Geek 组招新网页（复刻版） | 单文件页面，内联全部 SVG 装饰，不依赖外部图片 | [在线预览](https://cxh2026scmu.github.io/Tasks/index.html) ｜ 
+| Geek 组招新网页（复刻版） | 单文件页面，内联全部 SVG 装饰，不依赖外部图片 | [在线预览](https://cxh2026scmu.github.io/Tasks/index.html)  
 ## 目录结构
 
 ```text
