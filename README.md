@@ -24,6 +24,8 @@
 | JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) |
 | 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) |
 | 华为商城静态页面 | 页面源码与三张商品配图，含运行方式 | [华为商城静态页面](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
+| Geek 组招新网页复刻学习感想 | [Geek 组招新网页复刻学习感想](<Web study/Geek组招新网页制作学习感想.md>) |
+| Geek 组招新网页（复刻版） | 页面源码与 images 素材，任务要求见下节 | [Geek 组招新网页](./geek-recruit/) |
 ## 目录结构
 
 ```text
@@ -42,13 +44,28 @@
 ├── JavaScript学习笔记-1.md
 ├── JavaScript学习笔记-2.md
 ├── 华为商城网页制作学习感想.md
-└── huawei-shop/                    # 静态页面作业
-    ├── index.html                  # 单文件页面（结构 + 内联样式）
-    ├── README.md                   # 项目说明、技术点、运行方式
-    └── images/
-        ├── phone.jpeg              # 手机   956×771
-        ├── tablet.jpeg             # 平板   915×715
-        └── watch.jpeg              # 手表   990×775
+├── huawei-shop/                    # 静态页面作业
+│   ├── index.html                  # 单文件页面（结构 + 内联样式）
+│   ├── README.md                   # 项目说明、技术点、运行方式
+│   └── images/
+│       ├── phone.jpeg              # 手机   956×771
+│       ├── tablet.jpeg             # 平板   915×715
+│       └── watch.jpeg              # 手表   990×775
+└── geek-recruit/                   # Geek 组招新网页复刻
+    ├── index.html                  # 单文件页面（结构 + 内联样式 + 复制脚本）
+    ├── Geek组招新网页制作学习感想.md  # 实践感想
+    └── images/                     # 11 张配图：logo、实验室插画、四张方向图、三张 About 图标、二维码
+        ├── decoration_Geek.png
+        ├── hero-lab.png
+        ├── chameleon.png
+        ├── Geek_Programmer.png
+        ├── Geek_PM.png
+        ├── Geek_Game.png
+        ├── Geek_security.png
+        ├── about_Speech.png
+        ├── about_Diversity.png
+        ├── about_Time.png
+        └── qr.png
 ```
 
 ## 学习路径索引
@@ -62,11 +79,39 @@
   - [README 索引改造记录](./notes/Git学习笔记.md#六给仓库做一个readme索引)
 - **阶段三 —— 前端学习实战（HTML / CSS / JavaScript）**
 
-  大一阶段的前端学习记录：四份由 Word 整理的笔记（HTML、CSS、JavaScript 两份），加一篇华为商城静态页面的实践感想与配套源码。
+  大一阶段的前端学习记录：四份由 Word 整理的笔记（HTML、CSS、JavaScript 两份），加两篇静态页面的实践感想与配套源码（华为商城、Geek 组招新页）。
 
-  **实战：华为商城静态页面**
+  **实战一：华为商城静态页面**
 
   用 HTML + CSS 复刻华为商城首页的商品展示区：顶部标题栏、导航栏（首页 / 手机 / 平板 / 配件）、“热门商品”三张卡片（图片 + 名称 + 价格）。无 JavaScript、无框架、无外部依赖。
+
+  **实战二：Geek 组招新网页复刻**
+
+  复刻中南民族大学「新思路 · GEEK 组」2023 招新页：固定导航栏、中央 logo、四张方向介绍卡片（图文左右交替）、About US 三卡、Contact Us（复制邮箱 + 跳转链接 + 招新二维码）、Q&A 点击展开。单文件 `index.html` 加 `images/` 素材目录，纯 HTML / CSS / JavaScript，无框架、无外部依赖。
+
+  **任务要求点**
+
+  | 模块 | 要求 |
+  | --- | --- |
+  | 导航栏 | 页面内跳转 + 站外链接跳转，位置固定 |
+  | 中央 logo | 还原视频中展示的效果 |
+  | 介绍卡片 | 图文左右交替布局（基本要求） |
+  | Contact Us | 复制邮箱地址到剪贴板、跳转链接 |
+  | 问答部分 | 点击问题出现下拉回答内容 |
+  | 样式 | 不要求完全一致，圆角、阴影等做不到时接近或舍去即可 |
+  | 优先级 | 先保证结构与布局基本一致，再考虑其余样式 |
+  | 加分项 | 视频中展示的其余功能点做出来视作加分 |
+
+  额外的两处改动：2022 年招新二维码换成 2023 年版；原「游戏美术」方向换成「安全」方向（文案与图片由资料提供）。
+
+  **实现要点速览**
+
+  - 交替布局：`.row` 用 `display: flex`，`.row:nth-child(even) { flex-direction: row-reverse; }` 让偶数行图片跑到左边；
+  - 问答折叠：`<details>` / `<summary>` 浏览器原生展开，不用写 JS；
+  - 复制邮箱：优先 `navigator.clipboard.writeText()`，不支持时回退 `document.execCommand('copy')`；
+  - 导航固定：`position: sticky; top: 0`，配合 `href="#intro"` 这类锚点做页内跳转；
+  - 图片路径：全部写成 `images/xxx.png` 相对路径，源码与 `images/` 必须放在同一目录，否则整页裂图；
+  - 窄屏适配：一个 `@media (max-width: 768px)`，把横向排列统一压成单列。
 
   **知识点速览**
 
