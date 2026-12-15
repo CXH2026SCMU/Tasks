@@ -24,7 +24,7 @@
 | JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) |
 | 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) |
 | 华为商城静态页面 | 页面源码与三张商品配图，含运行方式 | [华为商城静态页面](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
-| Geek 组招新网页复刻学习感想 | [Geek 组招新网页复刻学习感想](<Web study/Geek组招新网页制作学习感想.md>) |
+| Geek 组招新网页复刻学习感想 | [Geek 组招新网页复刻学习感想](<Web study/Geek组招新网页复制学习感想.md>) |
 | Geek 组招新网页（复刻版） | 页面源码与 images 素材，任务要求见下节 | [Geek 组招新网页](./geek-recruit/) |
 ## 目录结构
 
