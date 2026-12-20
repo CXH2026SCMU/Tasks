@@ -24,7 +24,7 @@
 | JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) | — |
 | 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) | — |
 | Geek 组招新网页（复刻版 · 当前主页） | 单文件页面：固定导航 + 滚动进度 / 方向卡片图文交替 / Contact 复制邮箱 / Q&A 点击展开；装饰图形全部内联 SVG，配图以 base64 内嵌，不依赖外部素材。源码：`index.html` | [在线预览](https://cxh2026scmu.github.io/Tasks/) |
-| 华为商城动态版 | 商品列表 + 分类筛选 + 点击卡片跳详情页；`detail.html` 靠地址栏 `?id=` 取对应商品渲染。首页源码暂未入库，仓库内可直接看详情页；代码说明见 [华为商城动态版代码.md](<./华为商城动态版代码.md>) | [详情页预览](https://cxh2026scmu.github.io/Tasks/detail.html?id=phone) |
+| 华为商城动态版 | 商品列表 + 分类筛选 + 点击卡片跳详情页；`detail.html` 靠地址栏 `?id=` 取对应商品渲染。源码：[shop.html](<./shop.html>)、[detail.html](<./detail.html>)；代码说明见 [华为商城动态版代码.md](<./华为商城动态版代码.md>) | [商城首页](https://cxh2026scmu.github.io/Tasks/shop.html) · [详情页](https://cxh2026scmu.github.io/Tasks/detail.html?id=phone) |
 | 华为商城静态版（早期练习） | 纯 HTML + CSS 三卡片商品页，无 JavaScript、无外部依赖 | [静态版预览](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
 | Geek 组招新网页制作学习感想 | [Geek 招新网页制作学习感想](<./Geek招新网页制作学习感想.md>) | — |
 
