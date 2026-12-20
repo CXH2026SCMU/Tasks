@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>华为商城</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    header{background:#e64398;color:#fff;padding:15px;text-align:center;font-size:24px;}
+    /* 导航吸顶：滚动时固定在屏幕顶部 */
+    nav{position:sticky;top:0;z-index:100;background:#333;color:#fff;padding:10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+    nav a{color:#fff;margin:0 12px;text-decoration:none;}
+    nav a:hover{color:#e64398;}
+    nav a.active{color:#e64398;font-weight:bold;}
+    .container{width:90%;margin:20px auto;}
+    .goods{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+    /* 卡片可点击：鼠标变成小手 */
+    .card{border:1px solid #ddd;border-radius:10px;padding:16px;text-align:center;cursor:pointer;transition:transform .25s ease, box-shadow .25s ease;}
+    /* 鼠标悬停：卡片上浮、阴影加深 */
+    .card:hover{transform:translateY(-8px);box-shadow:0 12px 24px rgba(0,0,0,.16);}
+    .price{color:red;font-size:18px;margin-top:8px;}
+    /* 卡片上“查看详情”的提示文字 */
+    .tip{margin-top:10px;font-size:13px;color:#999;transition:color .25s ease;}
+    .card:hover .tip{color:#e64398;}
+    img{
+      max-width:140px;
+      height:auto;
+      margin-bottom:10px;
+      transition:transform .25s ease;
+    }
+    /* 卡片悬停时商品图轻微放大 */
+    .card:hover img{transform:scale(1.07);}
+  </style>
+</head>
+<body>
+  <header>华为商城</header>
+  <nav>
+    <a href="#" data-filter="all" class="active">首页</a>
+    <a href="#" data-filter="phone">手机</a>
+    <a href="#" data-filter="tablet">平板</a>
+    <a href="#" data-filter="band">手环</a>
+    <a href="#" data-filter="watch">手表</a>
+    <a href="#" data-filter="headphones">耳机</a>
+    <a href="#" data-filter="laptop">笔记本</a>
+    <a href="#" data-filter="printer">打印机</a>
+    <a href="#" data-filter="keyboard">键盘</a>
+    <a href="#" data-filter="maextro">MaextroS800</a>
+  </nav>
+  <div class="container">
+    <h2>热门商品</h2>
+    <div class="goods">
+      <div class="card" data-cat="phone" data-id="phone">
+         <img src="./images/phone.jpeg" alt="手机">
+        <h3>手机</h3>
+        <div class="price">¥ 4999</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="tablet" data-id="tablet">
+        <img src="./images/tablet.jpeg" alt="平板">
+        <h3>平板</h3>
+        <div class="price">¥ 3299</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="watch" data-id="watch">
+        <img src="./images/watch.jpeg" alt="智能手表">
+        <h3>手表</h3>
+        <div class="price">¥ 1599</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="maextro" data-id="maextro">
+       <img src="./images/MaextroS800.jpeg" alt="尊界 S800">
+        <h3>MaextroS800</h3>
+        <div class="price">¥ 708000</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="printer" data-id="printer">
+        <img src="./images/printer.jpeg" alt="打印机">
+        <h3>打印机</h3>
+        <div class="price">¥ 1899</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="headphones" data-id="headphones">
+       <img src="./images/headphones.jpeg" alt="耳机">
+        <h3>耳机</h3>
+        <div class="price">¥ 1499</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="laptop" data-id="laptop">
+        <img src="./images/laptop.jpeg" alt="笔记本">
+        <h3>笔记本</h3>
+        <div class="price">¥ 5999</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="band" data-id="band">
+      <img src="./images/band.jpeg" alt="手环">
+        <h3>手环</h3>
+        <div class="price">¥ 269</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+      <div class="card" data-cat="keyboard" data-id="keyboard">
+        <img src="./images/keyboard.jpeg" alt="键盘">
+        <h3>键盘</h3>
+        <div class="price">¥ 799</div>
+        <div class="tip">查看详情 &gt;</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 取到所有导航链接和商品卡片
+    const links = document.querySelectorAll('nav a');
+    const cards = document.querySelectorAll('.card');
+
+    // 一、导航分类筛选
+    links.forEach(function(link){
+      link.addEventListener('click', function(e){
+        e.preventDefault();              // 阻止 a 标签默认跳转
+        const filter = link.dataset.filter;
+
+        // 遍历卡片：匹配分类就显示，不匹配就隐藏
+        cards.forEach(function(card){
+          const show = filter === 'all' || card.dataset.cat === filter;
+          card.style.display = show ? '' : 'none';
+        });
+
+        // 高亮当前选中的导航项，先清掉其余的 active
+        links.forEach(function(l){ l.classList.remove('active'); });
+        link.classList.add('active');
+      });
+    });
+
+    // 二、点击商品卡片 → 跳到该商品的详情页
+    // 详情页统一是 detail.html，通过 ?id=商品编号 告诉它要显示哪个商品
+    cards.forEach(function(card){
+      card.addEventListener('click', function(){
+        const id = card.dataset.id;
+        window.location.href = 'detail.html?id=' + encodeURIComponent(id);
+      });
+    });
+  </script>
+</body>
+</html>
