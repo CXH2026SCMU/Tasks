@@ -10,96 +10,75 @@
 | 我想看 | 点这里 |
 | --- | --- |
 | Git 提交练习文档 | [hello.md](./hello.md) |
-| Git 学习笔记 |[Geek 与 GitHub 入门学习笔记.md](<./Geek 与 GitHub 入门学习笔记.md>)|
-|GitHub-markdown-note|[GitHub-markdown-note.md](<./GitHub-markdown-note.md>)|
-| 问题解决记录 |[问题解决记录.md](<./问题解决记录.md>)|
-## 仓库结构
+| Git 学习笔记 | [Geek 与 GitHub 入门学习笔记.md](<./Geek 与 GitHub 入门学习笔记.md>) |
+| GitHub-markdown-note | [GitHub-markdown-note.md](<./GitHub-markdown-note.md>) |
+| 问题解决记录 | [问题解决记录 .md](<./问题解决记录 .md>) |
+
 ### 阶段三：前端学习与实战
 
-| 文档 | 主要内容 | 源文件 |
+| 文档 | 主要内容 | 源文件 / 预览 |
 | --- | --- | --- |
-| HTML 学习笔记 | [HTML 学习笔记](<Web study/HTML学习笔记.md>) |
-| CSS 学习笔记 | [CSS 学习笔记](<Web study/CSS学习笔记.md>) |
-| JavaScript 学习笔记（一） | [JavaScript 学习笔记（一）](<Web study/JavaScript学习笔记-1.md>) |
-| JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) |
-| 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) |
-| 华为商城静态页面 | 页面源码与三张商品配图，含运行方式 | [华为商城静态页面](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
-| Geek 组招新网页复刻学习感想 | [Geek 招新网页制作学习感想](<./Geek招新网页制作学习感想.md>) |
-| Geek 组招新网页（复刻版） | 单文件页面，内联全部 SVG 装饰，不依赖外部图片 | [在线预览](https://cxh2026scmu.github.io/Tasks/index.html)  
+| HTML 学习笔记 | [HTML 学习笔记](<Web study/HTML学习笔记.md>) | — |
+| CSS 学习笔记 | [CSS 学习笔记](<Web study/CSS学习笔记.md>) | — |
+| JavaScript 学习笔记（一） | [JavaScript 学习笔记（一）](<Web study/JavaScript学习笔记-1.md>) | — |
+| JavaScript 学习笔记（二） | [JavaScript 学习笔记（二）](<Web study/JavaScript学习笔记-2.md>) | — |
+| 华为商城网页制作学习感想 | [华为商城网页制作学习感想](<Web study/华为商城网页制作学习感想.md>) | — |
+| 华为商城动态版（当前主页） | 商品列表 + 分类筛选 + 点击卡片跳详情页；`detail.html` 靠地址栏 `?id=` 取对应商品渲染。源码：`index.html`、`detail.html`、`images/`；代码说明见 [华为商城动态版代码.md](<./华为商城动态版代码.md>) | [在线预览](https://cxh2026scmu.github.io/Tasks/) |
+| 华为商城静态版（早期练习） | 纯 HTML + CSS 三卡片商品页，无 JavaScript、无外部依赖 | [静态版预览](https://cxh2026scmu.github.io/Tasks/Web%20study/) |
+| Geek 组招新网页制作学习感想 | [Geek 招新网页制作学习感想](<./Geek招新网页制作学习感想.md>) | — |
+
 ## 目录结构
 
 ```text
 .
-├── README.md                       # 本索引
-├── hello.md                        # Git 提交练习文档
-├── notes/                          # 学习笔记
-│   ├── Git学习笔记.md
-│   ├── Git进阶笔记.md
-│   └── 问题解决记录.md
-├── tech-assessment/                # 考核任务
-│   └── stage1/
-│       └── git-idea/               # 各人 Git 感想，提 PR 到这里
-├── HTML学习笔记.md
-├── CSS学习笔记.md
-├── JavaScript学习笔记-1.md
-├── JavaScript学习笔记-2.md
-├── 华为商城网页制作学习感想.md
-├── huawei-shop/                    # 静态页面作业
-│   ├── index.html                  # 单文件页面（结构 + 内联样式）
-│   ├── README.md                   # 项目说明、技术点、运行方式
-│   └── images/
-│       ├── phone.jpeg              # 手机   956×771
-│       ├── tablet.jpeg             # 平板   915×715
-│       └── watch.jpeg              # 手表   990×775
-└── geek-recruit/                   # Geek 组招新网页复刻
-    ├── index.html                  # 单文件页面（结构 + 内联样式 + 复制脚本）
-    ├── Geek组招新网页制作学习感想.md  # 实践感想
-    └── images/                     # 11 张配图：logo、实验室插画、四张方向图、三张 About 图标、二维码
-        ├── decoration_Geek.png
-        ├── hero-lab.png
-        ├── chameleon.png
-        ├── Geek_Programmer.png
-        ├── Geek_PM.png
-        ├── Geek_Game.png
-        ├── Geek_security.png
-        ├── about_Speech.png
-        ├── about_Diversity.png
-        ├── about_Time.png
-        └── qr.png
+├── README.md                          # 本索引
+├── hello.md                           # Git 提交练习文档
+├── Geek 与 GitHub 入门学习笔记.md
+├── GitHub-markdown-note.md
+├── 问题解决记录 .md
+├── Geek招新网页制作学习感想.md
+├── index.html                         # 华为商城动态版·首页（商品列表 + 分类筛选）
+├── detail.html                        # 华为商城动态版·详情页（?id= 取商品渲染）
+├── 华为商城动态版代码.md              # 动态版代码说明与完整源码
+├── images/                            # 动态版商品图（9 张 jpeg）
+└── Web study/                         # 前端学习笔记与早期静态练习
+    ├── HTML学习笔记.md
+    ├── CSS学习笔记.md
+    ├── JavaScript学习笔记-1.md
+    ├── JavaScript学习笔记-2.md
+    ├── 华为商城网页制作学习感想.md
+    ├── index.html                     # 华为商城静态版（早期三卡片练习）
+    ├── README.md
+    └── images/                        # 静态版配图
 ```
 
 ## 学习路径索引
 
-- **阶段一** —— 环境配置、Markdown 基础（产出见仓库根目录与 `tech-assessment/stage1/`）
+- **阶段一** —— 环境配置、Markdown 基础
 - **阶段二 —— Geek 的出厂设置：GitHub 进阶与 Git 学习**
-  - [Git 学习笔记](./notes/Git学习笔记.md) —— 工作区 / 暂存区 / 仓库模型、完整提交流程
   - [hello.md](./hello.md) —— 用 Git Bash 完成的第一次完整提交
-  - [更高效提交方式调研](./notes/Git学习笔记.md#五用-git-bash-提交麻烦吗有没有更高效的方式)
-  - [Git 进阶笔记](./notes/Git进阶笔记.md) —— 提交错了怎么回滚、冲突怎么解
+  - [Geek 与 GitHub 入门学习笔记.md](<./Geek 与 GitHub 入门学习笔记.md>) —— 工作区 / 暂存区 / 仓库模型、完整提交流程
+  - [GitHub-markdown-note.md](<./GitHub-markdown-note.md>) —— Markdown 常用写法整理
+  - [问题解决记录 .md](<./问题解决记录 .md>) —— 提交回滚、冲突解决与踩坑记录
 - **阶段三 —— 前端学习实战（HTML / CSS / JavaScript）**
 
-  大一阶段的前端学习记录：四份由 Word 整理的笔记（HTML、CSS、JavaScript 两份），加两篇静态页面的实践感想与配套源码（华为商城、Geek 组招新页）。
+  大一阶段的前端学习记录：四份由 Word 整理的笔记（HTML、CSS、JavaScript 两份），加两篇页面实践的感想与配套源码。
 
-  **实战一：华为商城静态页面**
+  **实战一：华为商城动态版（当前主页）**
 
-  用 HTML + CSS 复刻华为商城首页的商品展示区：顶部标题栏、导航栏（首页 / 手机 / 平板 / 配件）、“热门商品”三张卡片（图片 + 名称 + 价格）。无 JavaScript、无框架、无外部依赖。
+  在静态版基础上加入 JavaScript：导航分类筛选、卡片点击跳转详情页；详情页用一个 `PRODUCTS` 数据对象存放全部商品，靠地址栏 `?id=` 取对应商品渲染，后续加商品只需在数据对象里补一条记录，不用新建页面。
 
-  **实战二：Geek 组招新网页复刻**
+  - 首页 `index.html`：每张卡片带 `data-id`，点击后跳 `detail.html?id=商品编号`；
+  - 详情页 `detail.html`：面包屑、商品图、卖点、价格、规格参数表；未整理参数的商品显示「参数整理中」；
+  - 配图统一放 `images/`，用相对路径引用，源码与 `images/` 必须放在同一目录。
 
-  复刻中南民族大学「新思路 · GEEK 组」2023 招新页：固定导航栏、中央 logo、四张方向介绍卡片（图文左右交替）、About US 三卡、Contact Us（复制邮箱 + 跳转链接 + 招新二维码）、Q&A 点击展开。单文件 `index.html` 加 `images/` 素材目录，纯 HTML / CSS / JavaScript，无框架、无外部依赖。
+  **实战二：华为商城静态版（早期练习）**
 
-  **任务要求点**
+  用 HTML + CSS 复刻华为商城首页商品展示区：顶部标题栏、导航栏（首页 / 手机 / 平板 / 配件）、三张商品卡片（图片 + 名称 + 价格），无 JavaScript、无框架、无外部依赖，源码见 `Web study/index.html`。
 
-  | 模块 | 要求 |
-  | --- | --- |
-  | 导航栏 | 页面内跳转 + 站外链接跳转，位置固定 |
-  | 中央 logo | 还原视频中展示的效果 |
-  | 介绍卡片 | 图文左右交替布局（基本要求） |
-  | Contact Us | 复制邮箱地址到剪贴板、跳转链接 |
-  | 问答部分 | 点击问题出现下拉回答内容 |
-  | 样式 | 不要求完全一致，圆角、阴影等做不到时接近或舍去即可 |
-  | 优先级 | 先保证结构与布局基本一致，再考虑其余样式 |
-  | 加分项 | 视频中展示的其余功能点做出来视作加分 |
+  **Geek 组招新网页复刻**
+
+  复刻中南民族大学「新思路 · GEEK 组」2023 招新页：固定导航栏、中央 logo、方向介绍卡片图文左右交替、About US 三卡、Contact Us（复制邮箱 + 跳转链接 + 二维码）、Q&A 点击展开。实践感想见 [Geek招新网页制作学习感想.md](<./Geek招新网页制作学习感想.md>)。
 
   **实现要点速览**
 
@@ -107,7 +86,7 @@
   - 问答折叠：`<details>` / `<summary>` 浏览器原生展开，不用写 JS；
   - 复制邮箱：优先 `navigator.clipboard.writeText()`，不支持时回退 `document.execCommand('copy')`；
   - 导航固定：`position: sticky; top: 0`，配合 `href="#intro"` 这类锚点做页内跳转；
-  - 图片路径：全部写成 `images/xxx.png` 相对路径，源码与 `images/` 必须放在同一目录，否则整页裂图；
+  - 图片路径：写成 `images/xxx.jpeg` 相对路径，源码与 `images/` 必须放在同一目录，否则整页裂图；
   - 窄屏适配：一个 `@media (max-width: 768px)`，把横向排列统一压成单列。
 
   **知识点速览**
@@ -137,4 +116,4 @@
 
 ## 问题排查
 
-踩过的坑都记在 [问题解决记录](./notes/问题解决记录.md) 里，按「现象 → 原因 → 解法」三段式书写，遇到相同报错可以先在这里搜一遍。
+踩过的坑都记在 [问题解决记录 .md](<./问题解决记录 .md>) 里，按「现象 → 原因 → 解法」三段式书写，遇到相同报错可以先在这里搜一遍。
